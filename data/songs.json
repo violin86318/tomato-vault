@@ -1,7 +1,195 @@
 {
-  "generated_at": "2026-11-28T17:31:26.842979",
-  "total_songs": 800,
+  "generated_at": "2026-11-29T16:55:14.578515",
+  "total_songs": 805,
   "songs": [
+    {
+      "slug": "眼泪不值钱_2026-11-30",
+      "title": "眼泪不值钱",
+      "dir": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_眼泪不值钱",
+      "date": "2026-11-30",
+      "genre_code": "sad",
+      "genre_label": "失恋/孤独/情感共鸣",
+      "genre_icon": "🌧️",
+      "genre_color": "#3498db",
+      "chord": "1645",
+      "bpm": 80,
+      "dimension": "番茄专项",
+      "dimensionIcon": "🍅",
+      "versions": [
+        {
+          "filename": "眼泪不值钱_v1.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_眼泪不值钱/眼泪不值钱_v1.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 6.3
+        },
+        {
+          "filename": "眼泪不值钱_v1_160k.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_眼泪不值钱/眼泪不值钱_v1_160k.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 5.2
+        }
+      ],
+      "cover": {
+        "path": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_眼泪不值钱/cover_眼泪不值钱.jpg",
+        "all_covers": [
+          "/Users/wanglingwei/Music/番茄音乐/2026-11-30_眼泪不值钱/cover_眼泪不值钱.jpg"
+        ]
+      },
+      "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_眼泪不值钱/眼泪不值钱_poster.png",
+      "lyrics_file": "[Intro]\n又是一个睡不着的深夜\n窗外的雨下了一整夜\n我知道你不会再回来了\n\n[Verse 1]\n凌晨两点半我又翻到你的朋友圈\n你和朋友的合照笑得特别好看\n我把手机扣在枕头旁边闭上眼\n可你的脸在黑暗里越来越清楚\n数羊数到六百只还是睡不着\n楼上情侣在笑我们从前也这样\n原来最难熬的不是分手那一晚\n是分开以后每个想起你的晚上\n\n[Chorus]\n眼泪不值钱 滴答滴 滴答滴\n掉了整晚你也不会心疼一下\n想你不值钱 滴答滴 滴答滴\n攒了满心的话最后成了笑话\n放不下不值钱 滴答滴 滴答滴\n你走得干脆只有我原地犯傻\n算了吧 算了吧 心碎太贵 我真的付不起啦\n\n[Verse 2]\n周末路过我们常去的那家火锅店\n老板娘笑着问我今天怎么就一个\n我说他在加班她愣了一下没说话\n两个人爱吃的菜我一个人吃不完\n打包的菜放到冰箱里放到过期\n朋友约我出门我总说下次再说\n其实我只是怕路过有你的那条街\n一个人的电影散场哭得像个傻子\n\n[Pre-Chorus]\n朋友都劝我说时间会治好一切\n可今天和昨天一样想你怎么办\n不是我不肯放手是心它不肯走\n\n[Chorus]\n眼泪不值钱 滴答滴 滴答滴\n掉了整晚你也不会心疼一下\n想你不值钱 滴答滴 滴答滴\n攒了满心的话最后成了笑话\n放不下不值钱 滴答滴 滴答滴\n你走得干脆只有我原地犯傻\n算了吧 算了吧 心碎太贵 我真的付不起啦\n\n[Bridge]\n如果你过得很好那我就放心了\n如果你也难过拜托不要告诉我\n我怕我一心疼又会哭到天亮\n我爱你这件事就到今天为止吧\n\n[Chorus]\n眼泪不值钱 滴答滴 滴答滴\n掉了整晚你也不会心疼一下\n想你不值钱 滴答滴 滴答滴\n攒了满心的话最后成了笑话\n放不下不值钱 滴答滴 滴答滴\n你走得干脆只有我原地犯傻\n算了吧 算了吧 心碎太贵 我真的付不起啦\n\n[Chorus]\n眼泪不值钱 滴答滴 滴答滴\n掉了整晚你也不会心疼一下\n想你不值钱 滴答滴 滴答滴\n攒了满心的话最后成了笑话\n放不下不值钱 滴答滴 滴答滴\n你走得干脆只有我原地犯傻\n算了吧 算了吧 这一次就真的算了吧\n\n[Outro]\n雨停了 天也快亮了\n我对着镜子把眼泪擦掉\n眼泪不值钱 可我自己很值钱",
+      "duration": 274
+    },
+    {
+      "slug": "桥上等你_2026-11-30",
+      "title": "桥上等你",
+      "dir": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_桥上等你",
+      "date": "2026-11-30",
+      "genre_code": "guofeng",
+      "genre_label": "民族风/古诗词改编/中国风",
+      "genre_icon": "🏮",
+      "genre_color": "#9b59b6",
+      "chord": "大调卡农",
+      "bpm": 90,
+      "dimension": "番茄专项",
+      "dimensionIcon": "🍅",
+      "versions": [
+        {
+          "filename": "桥上等你_v1.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_桥上等你/桥上等你_v1.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 7.4
+        },
+        {
+          "filename": "桥上等你_v1_128k.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_桥上等你/桥上等你_v1_128k.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 4.9
+        }
+      ],
+      "cover": {
+        "path": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_桥上等你/cover_桥上等你.jpg",
+        "all_covers": [
+          "/Users/wanglingwei/Music/番茄音乐/2026-11-30_桥上等你/cover_桥上等你.jpg"
+        ]
+      },
+      "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_桥上等你/桥上等你_poster.png",
+      "lyrics_file": "[Intro]\n月亮升起来照着河边的老楼\n晚风轻轻吹过石桥的栏杆\n我抱着琴坐在这里等你\n\n[Verse 1]\n三年前你撑着伞从桥上走过\n那天的雨下得特别温柔\n你问去城南的码头怎么走\n我陪你走过了一整条老街\n后来你常来桥边听我弹琴\n你说这琴声比酒还醉人\n那年你收拾行囊要去远方\n说好桃花开了就回来见我\n\n[Chorus]\n等你等你 我在桥上等你\n月亮圆了我在桥上等你\n大雪落了我在桥上等你\n琴弦断了我在桥上等你\n可你怎么还不回来呀\n我爱你 放不下 桥上等你\n等你等你 我在桥上等你\n\n[Verse 2]\n如今我每天黄昏都来桥上\n看晚风吹皱一整条河水\n下了雪我也舍不得先离开\n让雪花落满肩头和眉间\n来往的人都有人陪着回家\n只有我还站在老地方等你\n手里攥着你送我的那块玉\n月亮陪我站到三更以后\n\n[Pre-Chorus]\n桥头的灯灭了我还不想走\n有人劝我说别再等下去了\n可我白天黑夜都在想你呀\n\n[Chorus]\n等你等你 我在桥上等你\n月亮圆了我在桥上等你\n大雪落了我在桥上等你\n琴弦断了我在桥上等你\n可你怎么还不回来呀\n我爱你 放不下 桥上等你\n等你等你 我在桥上等你\n\n[Bridge]\n青石板上还留着你来过的脚印\n我把你的名字刻在栏杆上\n就算等到黑发变成了白发\n我也要在这桥上等你回来\n\n[Chorus]\n等你等你 我在桥上等你\n月亮圆了我在桥上等你\n大雪落了我在桥上等你\n琴弦断了我在桥上等你\n可你怎么还不回来呀\n我爱你 放不下 桥上等你\n等你等你 我在桥上等你\n\n[Chorus]\n等你等你 我在桥上等你\n月亮圆了我在桥上等你\n大雪落了我在桥上等你\n琴弦断了我在桥上等你\n我相信你一定会回来的\n我爱你 放不下 桥上等你\n等你等你 我在桥上等你\n\n[Outro]\n月亮落下去了明天还会升起\n我明天还是会来桥上等你\n这座桥都记得我有多爱你",
+      "duration": 322
+    },
+    {
+      "slug": "扇子摇_2026-11-30",
+      "title": "扇子摇",
+      "dir": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_扇子摇",
+      "date": "2026-11-30",
+      "genre_code": "dance",
+      "genre_label": "广场舞/DJ舞曲/车载慢摇",
+      "genre_icon": "💃",
+      "genre_color": "#e74c5e",
+      "chord": "6415",
+      "bpm": 128,
+      "dimension": "番茄专项",
+      "dimensionIcon": "🍅",
+      "versions": [
+        {
+          "filename": "扇子摇_v1.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_扇子摇/扇子摇_v1.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 5.2
+        }
+      ],
+      "cover": {
+        "path": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_扇子摇/cover_扇子摇.jpg",
+        "all_covers": [
+          "/Users/wanglingwei/Music/番茄音乐/2026-11-30_扇子摇/cover_扇子摇.jpg"
+        ]
+      },
+      "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_扇子摇/扇子摇_poster.png",
+      "lyrics_file": "[Intro]\n傍晚的广场热闹起来了\n音响一开人群围成了圈\n红扇子一打开 舞步就上场\n\n[Verse 1]\n我拿着红扇子站在老地方\n等着你像每天一样走过来\n你今天穿着我夸过的白衬衫\n音响放着我们都会唱的情歌\n我的心跳快得像小鼓在敲\n扇子遮住脸也藏不住笑\n以前喜欢你只敢偷偷地想\n这句话我不想再憋到明天\n\n[Chorus]\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n摇到你的心里绕一绕\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n我爱你今晚就说出口\n\n[Verse 2]\n你说想学我手里这支扇子舞\n我手把手教你怎么转身\n你一紧张就踩到我的脚\n我笑着说不急慢慢来就好\n旁边的大妈笑得比我还开心\n起哄说我们俩特别般配\n我嘴上说别乱讲心里甜\n你趁机悄悄牵住我的手\n\n[Pre-Chorus]\n音乐放到最响的那一段\n你牵着我的手没有松开\n我的心思全都写在脸上\n\n[Chorus]\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n摇到你的心里绕一绕\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n我爱你今晚就说出口\n\n[Bridge]\n从今晚起你就是我的舞伴\n小广场就是我们的舞台\n你说明天傍晚还来等我\n我摇着扇子一口就答应\n\n[Chorus]\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n摇到你的心里绕一绕\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n你点点头说你也爱我\n\n[Chorus]\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n摇到你的心里绕一绕\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n扇子摇 摇啊摇\n你也说你也放不下我\n\n[Outro]\n音乐停了我的心还在跳\n扇子放下了手还牵得牢\n明晚的广场我们不见不散",
+      "duration": 225
+    },
+    {
+      "slug": "想牵你手_2026-11-30",
+      "title": "想牵你手",
+      "dir": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_想牵你手",
+      "date": "2026-11-30",
+      "genre_code": "viral_pop",
+      "genre_label": "抖音热歌/口水歌/欢快洗脑",
+      "genre_icon": "🍬",
+      "genre_color": "#f39c12",
+      "chord": "4536251",
+      "bpm": 115,
+      "dimension": "番茄专项",
+      "dimensionIcon": "🍅",
+      "versions": [
+        {
+          "filename": "想牵你手_v1.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_想牵你手/想牵你手_v1.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 6.3
+        },
+        {
+          "filename": "想牵你手_v1_160k.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_想牵你手/想牵你手_v1_160k.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 5.2
+        }
+      ],
+      "cover": {
+        "path": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_想牵你手/cover_想牵你手.jpg",
+        "all_covers": [
+          "/Users/wanglingwei/Music/番茄音乐/2026-11-30_想牵你手/cover_想牵你手.jpg"
+        ]
+      },
+      "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_想牵你手/想牵你手_poster.png",
+      "lyrics_file": "[Intro]\n今天天气特别好 我一出门就想你\n喜欢你这件事藏了好久 今天想说给你听\n等会儿见到你别笑我 我真的有点紧张\n\n[Verse 1]\n下班以后我在街角买了两杯奶茶\n你穿着白色外套笑着朝我跑过来\n我们沿着河边走到路灯都亮起来\n你说今天的晚风吹得人特别愉快\n我偷偷看你一眼心跳忽然快起来\n你的手碰到我的手又很快移开\n我假装看着前方满脑子都是你\n送到你家楼下我还不想说拜拜\n\n[Chorus]\n想牵你手 想牵你手 想和你慢慢走\n想牵你手 想牵你手 想陪在你左右\n想牵你手 想牵你手 想陪你到以后\n这次我不想再等了 我想牵你手\n想牵你手 想牵你手 想要你每天想我\n想牵你手 想牵你手 想听你说爱我\n想牵你手 想牵你手 想把心事说破\n如果你也愿意 现在就说你也想我\n\n[Verse 2]\n第二天我醒得很早给你发了早安\n你回了一个笑脸问我吃早饭没\n我们约在老地方你来得有点晚\n你坐下先说抱歉然后递给我糖果\n我说等你没关系其实刚到没多久\n你忽然问我昨晚是不是有话没说\n我点头又脸红把心里话说了好久\n你笑着把手伸来说那就试试看吧\n\n[Pre-Chorus]\n我紧张得掌心冒汗还是握紧了你\n你说我笑得有点傻却没有松开手\n那天的阳光很暖我到现在还记得\n\n[Chorus]\n想牵你手 想牵你手 想和你慢慢走\n想牵你手 想牵你手 想陪在你左右\n想牵你手 想牵你手 想陪你到以后\n这次我不想再等了 我想牵你手\n想牵你手 想牵你手 想要你每天想我\n想牵你手 想牵你手 想听你说爱我\n想牵你手 想牵你手 想把心事说破\n如果你也愿意 现在就说你也想我\n\n[Bridge]\n后来我们走过很多普通的日子\n吵架以后我还是会先去找你\n我不想再猜你的心也不想再后退\n我爱你这件事想每天说给你听\n\n[Chorus]\n想牵你手 想牵你手 想和你慢慢走\n想牵你手 想牵你手 想陪在你左右\n想牵你手 想牵你手 想陪你到以后\n这次我不想再等了 我想牵你手\n想牵你手 想牵你手 想要你每天想我\n想牵你手 想牵你手 想听你说爱我\n想牵你手 想牵你手 想把心事说破\n如果你也愿意 现在就说你也想我\n\n[Chorus]\n想牵你手 想牵你手 想和你慢慢走\n想牵你手 想牵你手 想陪在你左右\n想牵你手 想牵你手 想陪你到以后\n这次我不想再等了 我想牵你手\n想牵你手 想牵你手 想要你每天想我\n想牵你手 想牵你手 想听你说爱我\n想牵你手 想牵你手 想把心事说破\n如果你也愿意 现在就说你也想我\n\n[Outro]\n这次我真的不会再放开你的手\n以后每个普通日子我都想陪你走\n我爱你这件事 我要一直说到最后",
+      "duration": 274
+    },
+    {
+      "slug": "妈的电话_2026-11-30",
+      "title": "妈的电话",
+      "dir": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_妈的电话",
+      "date": "2026-11-30",
+      "genre_code": "hometown",
+      "genre_label": "乡愁/励志/朴实口语",
+      "genre_icon": "🏠",
+      "genre_color": "#27ae60",
+      "chord": "卡农变体",
+      "bpm": 100,
+      "dimension": "番茄专项",
+      "dimensionIcon": "🍅",
+      "versions": [
+        {
+          "filename": "妈的电话_v1.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_妈的电话/妈的电话_v1.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 7.2
+        },
+        {
+          "filename": "妈的电话_v1_128k.mp3",
+          "filepath": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_妈的电话/妈的电话_v1_128k.mp3",
+          "platform": "flowmusic",
+          "version_tag": "v1",
+          "size_mb": 4.8
+        }
+      ],
+      "cover": {
+        "path": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_妈的电话/cover_妈的电话.jpg",
+        "all_covers": [
+          "/Users/wanglingwei/Music/番茄音乐/2026-11-30_妈的电话/cover_妈的电话.jpg"
+        ]
+      },
+      "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-30_妈的电话/妈的电话_poster.png",
+      "lyrics_file": "[Intro]\n喂 妈 是我\n嗯 刚下班 你吃饭了没\n好 我挺好的 你别担心啊\n\n[Verse 1]\n我在深圳的出租屋加班到半夜\n末班地铁把我载回城中村\n手机一震屏幕上是妈的号码\n她总挑这个点问吃饭了没有\n我说吃了其实泡面还在桌上\n她问我钱够不够被子厚不厚\n我说够她就放心地笑出了声\n挂了电话出租屋安静得吓人\n\n[Chorus]\n妈的电话一响 我就想回李家湾\n妈的电话一响 我就想起老屋的灯\n妈的电话一响 我就想起村口老槐树\n接起来我说的却是 妈我挺好的\n\n想你了 想你了\n说不出口 说不出口\n你问一句吃饭没 我回一句吃了啊\n挂了电话眼泪才敢往下掉\n\n[Verse 2]\n其实我在城里过得没那么好\n房租涨了工资还是那几个数\n上个月发烧我一个人去医院\n输液的时候她的电话打进来\n我举着吊瓶躲到走廊去接\n她说我声音不对是不是病了\n我说没事就是熬夜熬哑了嗓子\n那天挂了电话我哭得像个孩子\n\n[Pre-Chorus]\n她放不下我 我也放不下她\n一句想你憋了三年没说出口\n等她电话再响我一定不装了\n\n[Chorus]\n妈的电话一响 我就想回李家湾\n妈的电话一响 我就想起老屋的灯\n妈的电话一响 我就想起村口老槐树\n接起来我说的却是 妈我挺好的\n\n想你了 想你了\n说不出口 说不出口\n你问一句吃饭没 我回一句吃了啊\n挂了电话眼泪才敢往下掉\n\n[Bridge]\n腊月二十八我抢到了回李家湾的票\n我先打过去说妈我今年回家过年\n电话那头她愣了半天哭着说好\n这一次我先说了妈我好想你\n\n[Chorus]\n妈的电话一响 我就想回李家湾\n妈的电话一响 我就想起老屋的灯\n妈的电话一响 我就想起村口老槐树\n这一次我说的是 妈我想你啊\n\n想你了 想你了\n说出口了 说出口了\n你在那头哭着说妈也想你\n那晚我睡了三年来最香的一觉\n\n[Chorus]\n妈的电话一响 我就想回李家湾\n妈的电话一响 我就想起老屋的灯\n妈的电话一响 我就想起村口老槐树\n以后每个礼拜 换我先打给你\n\n我爱你 我爱你\n说出来了 说出来了\n你在电话那头哭着笑出了声\n好好好 回家妈给你下碗热面\n\n[Outro]\n喂 妈 我到村口了\n我看见你了 我跑起来了\n这一次 换我跑着去抱你",
+      "duration": 313
+    },
     {
       "slug": "水袖_2026-11-29",
       "title": "水袖",
@@ -32,7 +220,14 @@
       },
       "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-29_水袖/水袖_poster.png",
       "lyrics_file": "[Intro]\n月亮升上来 戏楼的灯亮了\n我描好眉 抖开这一双水袖\n今晚的戏 还是唱给你一个人听\n\n[Verse 1]\n那年你在戏楼第三排坐下\n我一开口你就抬头望着我\n台上唱的是别人的悲欢离合\n台下你的眼睛只跟着我走\n散了场你在后门的台阶等我\n你递来披风说夜里的风大\n那晚的月亮照亮你的侧脸\n从那以后我唱戏都想着你\n\n[Chorus]\n水袖甩呀甩 甩出去全是想你\n水袖转呀转 转回来还是等你\n水袖飘呀飘 飘起来都是念你\n一句我爱你 唱进了戏文里\n台下的人换了一批又一批\n第三排那个位子 一直空在那里\n\n[Verse 2]\n后来你说要去很远的北方\n你说等你安顿好就来接我\n我说好 我在戏楼哪儿也不去\n一等就等过了三个冬天\n琴弦断了一根又续上一根\n台下的掌声换了一茬又一茬\n只有第三排的位子一直空着\n雪落满窗 我还是唱给你听\n\n[Pre-Chorus]\n琴弹到三更 月亮偏了西\n台上的我笑着 台下的我哭\n这场戏我放不下 你也回不来\n\n[Chorus]\n水袖甩呀甩 甩出去全是想你\n水袖转呀转 转回来还是等你\n水袖飘呀飘 飘起来都是念你\n一句我爱你 唱进了戏文里\n台下的人换了一批又一批\n第三排那个位子 一直空在那里\n\n[Bridge]\n有人从北方带回你的消息\n说你在那边早成了家\n我摇头说他们一定是弄错了\n可眼泪不争气地掉了下来\n\n[Chorus]\n水袖甩呀甩 甩出去全是想你\n水袖转呀转 转回来还是等你\n水袖飘呀飘 飘起来都是念你\n一句我爱你 唱进了戏文里\n台下的人换了一批又一批\n第三排那个位子 一直空在那里\n\n[Chorus]\n水袖甩呀甩 甩出去还是想你\n水袖转呀转 转回来还是等你\n水袖飘呀飘 飘起来还是念你\n一句我爱你 送到风里雪里\n唱到头发都白了 你也没回信\n下辈子换你上台 唱一回给我听\n\n[Outro]\n散了场我把水袖轻轻叠好\n月亮还挂在戏楼的檐角上\n你要是哪天路过 就进来听一段",
-      "duration": 326
+      "duration": 326,
+      "youmind_cover_cdn": "https://cdn.youmindassets.com/user-files/522320d7b145866aeaba18dbbbd0e347a5aad19600d85e3f3de3155b9ebdbea3",
+      "youmind_uploaded": true,
+      "youmind_cdn_date": "2026-11-29",
+      "youmind_poster_cdn": "https://cdn.youmindassets.com/user-files/7370a7986d8a180385848a26e04d4aaee9c066b4ee3e34733d4d2165b7577c21",
+      "youmind_mp3_cdn": "https://cdn.youmindassets.com/user-files/3c28760859e3901c1c61532533519d41bb5f2bebb41bbe7078f358e010528010",
+      "emotion": "",
+      "genre": ""
     },
     {
       "slug": "晚八点_2026-11-29",
@@ -64,7 +259,14 @@
       },
       "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-29_晚八点/晚八点_poster.png",
       "lyrics_file": "[Intro]\n晚八点 灯亮了\n音乐响起来了\n心跳动起来了\n\n[Verse 1]\n今天下了班吃了碗热汤面\n换上运动鞋出门去广场那边\n音响一开音乐准时响起来\n跳舞的人已经围了一大圈\n我跟着节拍一步两步踩\n跳着跳着心里就想起了你\n以前这首歌你陪我一起跳\n现在只有我一个人在跳\n\n[Chorus]\n晚八点 晚八点\n想你一遍又一遍\n晚八点 晚八点\n爱你一天又一天\n晚八点 晚八点\n心跳快了一点点\n放不下 放不下\n你什么时候回到我身边\n\n[Verse 2]\n第二遍音乐又响起来了\n身边的舞伴换了好几拨\n你以前总站在我的右手边\n跟着节奏晃得比谁都开心\n现在那个位置空了很久了\n我还是习惯往右边看一眼\n跳完舞一个人慢慢往家走\n心里那句话已经到了嘴边\n\n[Pre-Chorus]\n时针一走到晚上八点整\n心里的话就自己跑出来了\n我想你 这三个字藏不住了\n\n[Chorus]\n晚八点 晚八点\n想你一遍又一遍\n晚八点 晚八点\n爱你一天又一天\n晚八点 晚八点\n心跳快了一点点\n放不下 放不下\n你什么时候回到我身边\n\n[Bridge]\n我把想你写进这首曲子里\n每一拍都是没说完的话\n要是哪天你路过这个广场\n就能听见我在喊你的名字\n\n[Chorus]\n晚八点 晚八点\n想你一遍又一遍\n晚八点 晚八点\n爱你一天又一天\n晚八点 晚八点\n心跳快了一点点\n放不下 放不下\n你什么时候回到我身边\n\n[Chorus]\n晚八点 晚八点\n想你一遍又一遍\n晚八点 晚八点\n爱你一天又一天\n晚八点 晚八点\n心跳快了一点点\n放不下 放不下\n你什么时候回到我身边\n\n[Outro]\n音乐停了灯也暗了\n心里那首歌还没停\n明天晚八点 我还在这里等你",
-      "duration": 230
+      "duration": 230,
+      "youmind_cover_cdn": "https://cdn.youmindassets.com/user-files/41c65076916f92d5188d16f4a55ec708b8278c3d623df08cecf2e6600dd81be0",
+      "youmind_uploaded": true,
+      "youmind_cdn_date": "2026-11-29",
+      "youmind_poster_cdn": "https://cdn.youmindassets.com/user-files/03fb3093474a71b8979dafc6bf996eeb70df43aa205b005b18d0053995d01651",
+      "youmind_mp3_cdn": "https://cdn.youmindassets.com/user-files/025a6d581bf7357e7902092f24b6a04fa48b9c022589910df78a70ca45ac906a",
+      "emotion": "",
+      "genre": ""
     },
     {
       "slug": "拼一把_2026-11-29",
@@ -96,7 +298,14 @@
       },
       "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-29_拼一把/拼一把_poster.png",
       "lyrics_file": "[Intro]\n村口的老柳树在风里摇\n妈妈喊我的小名声音拖得老长\n我说妈 你等我出去拼一把\n\n[Verse 1]\n十八岁那年我背上蛇皮袋\n妈妈把两百块钱塞进我手心\n她说娃到了记得打个电话\n火车开动她追着走了好几步\n这些年我在深圳搬砖扛水泥\n手上磨出的茧子硬得像石头\n每个月发了工资我先存一半\n剩下的寄回家给妈妈攒着\n\n[Chorus]\n拼一把 拼一把\n为了妈妈我拼一把\n拼一把 拼一把\n为了老屋我拼一把\n拼一把 拼一把\n为了村口我拼一把\n我不是想当什么大英雄\n就想让你过上好日子啊\n\n[Verse 2]\n城里的高楼一栋比一栋高\n我梦里全是老屋那面土墙\n妈妈的背驼了头发白了一半\n视频里她笑得眼睛眯成一条线\n她说屋后的橘子树又挂果了\n甜得很等你回来摘着吃\n我在这头眼泪一下就下来了\n擦擦脸第二天接着上工去\n\n[Pre-Chorus]\n工友笑我想家想得没出息\n我说你们不懂家是什么\n想家的人干活才有使不完的劲\n\n[Chorus]\n拼一把 拼一把\n为了妈妈我拼一把\n拼一把 拼一把\n为了老屋我拼一把\n拼一把 拼一把\n为了村口我拼一把\n我不是想当什么大英雄\n就想让你过上好日子啊\n\n[Bridge]\n其实我一直放不下你呀\n一个人守着老屋多冷清\n妈妈我想你 我爱你\n这回我要当面说给你听\n\n[Chorus]\n拼一把 拼一把\n为了妈妈我拼一把\n拼一把 拼一把\n为了老屋我拼一把\n拼一把 拼一把\n为了村口我拼一把\n我不是想当什么大英雄\n就想让你过上好日子啊\n\n[Chorus]\n拼一把 拼一把\n为了妈妈我拼一把\n拼一把 拼一把\n为了老屋我拼一把\n拼一把 拼一把\n为了村口我拼一把\n车票已经攥在我的手心里\n今年过年我一定回家\n\n[Outro]\n火车进站的时候天刚亮\n远远就看见村口那棵老柳树\n妈 我回来了 这一把拼得值",
-      "duration": 208
+      "duration": 208,
+      "youmind_cover_cdn": "https://cdn.youmindassets.com/user-files/4540ac9590b7b038cde82c5e7ca8bb4c7e50829b577d20049ba0d5ad0efc9000",
+      "youmind_uploaded": true,
+      "youmind_cdn_date": "2026-11-29",
+      "youmind_poster_cdn": "https://cdn.youmindassets.com/user-files/f0db3d5a646c07709371e6aac0f413713b809d2fa739ea981be0df11743afb7e",
+      "youmind_mp3_cdn": "https://cdn.youmindassets.com/user-files/5efca0dd75a7648022050bf391e2129a7d8de8fa58881e559609e2517d5d89f8",
+      "emotion": "",
+      "genre": ""
     },
     {
       "slug": "怦怦跳_2026-11-29",
@@ -128,7 +337,14 @@
       },
       "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-29_怦怦跳/怦怦跳_poster.png",
       "lyrics_file": "[Intro]\n你听 我的心跳最近有点吵\n一想到某个人就跳个不停\n这首歌就是答案你自己听\n\n[Verse 1]\n那天放学你路过我们班的门口\n阳光把你的白衬衫照得发光\n你回头冲我笑了一下就走开\n我心里从此住进一只小兔子\n一整晚翻来覆去想的全是你\n第二天我掐准时间守在路口\n你笑着问我是不是又在等你\n我红着脸说只是顺路经过\n\n[Chorus]\n怦怦跳 怦怦跳 见到你怦怦跳\n怦怦跳 怦怦跳 想着你怦怦跳\n怦怦跳 怦怦跳 梦见你怦怦跳\n小心思全都被你猜中了\n怦怦跳 怦怦跳 牵手时怦怦跳\n怦怦跳 怦怦跳 亲亲时怦怦跳\n怦怦跳 怦怦跳 停不下来了\n整颗心都被你没收了\n\n[Verse 2]\n后来我们一起喝奶茶逛街看电影\n你总是把吸管插好再递给我\n下雨天你把伞悄悄往我这边斜\n淋湿的半边肩膀让我好心疼\n现在我坐在你的单车后座上\n抱着你的腰把脸贴上你后背\n路边霓虹灯再亮我都懒得看\n只想听两颗心跳在一起的声音\n\n[Pre-Chorus]\n不知道从哪一秒钟开始\n我的世界全都被你占据\n这感觉甜得像汽水冒泡泡\n\n[Chorus]\n怦怦跳 怦怦跳 见到你怦怦跳\n怦怦跳 怦怦跳 想着你怦怦跳\n怦怦跳 怦怦跳 梦见你怦怦跳\n小心思全都被你猜中了\n怦怦跳 怦怦跳 牵手时怦怦跳\n怦怦跳 怦怦跳 亲亲时怦怦跳\n怦怦跳 怦怦跳 停不下来了\n整颗心都被你没收了\n\n[Bridge]\n如果心跳真的有声音\n一定吵得像过年的鞭炮\n干脆凑到你的耳朵旁边\n大声说一句我爱你\n\n[Chorus]\n怦怦跳 怦怦跳 见到你怦怦跳\n怦怦跳 怦怦跳 想着你怦怦跳\n怦怦跳 怦怦跳 梦见你怦怦跳\n小心思全都被你猜中了\n怦怦跳 怦怦跳 牵手时怦怦跳\n怦怦跳 怦怦跳 亲亲时怦怦跳\n怦怦跳 怦怦跳 停不下来了\n整颗心都被你没收了\n\n[Chorus]\n怦怦跳 怦怦跳 今天也怦怦跳\n怦怦跳 怦怦跳 明天也怦怦跳\n怦怦跳 怦怦跳 永远都怦怦跳\n这辈子我就赖上你了\n怦怦跳 怦怦跳 原来你也怦怦跳\n怦怦跳 怦怦跳 为我而怦怦跳\n怦怦跳 怦怦跳 跳成一颗了\n往后余生一起跳下去吧\n\n[Outro]\n歌快唱完了心跳还没刹车\n如果你也听得脸红心跳\n那我们就一起怦怦跳下去",
-      "duration": 249
+      "duration": 249,
+      "youmind_cover_cdn": "https://cdn.youmindassets.com/user-files/6e341062625304dcc822e6873ebf3d26c3ab6cc82459887f40a2aba2a03cfc05",
+      "youmind_uploaded": true,
+      "youmind_cdn_date": "2026-11-29",
+      "youmind_poster_cdn": "https://cdn.youmindassets.com/user-files/9d90cba0c94087946d822846fe82290f7a7c4a5290fdac6b222fc24626d27e88",
+      "youmind_mp3_cdn": "https://cdn.youmindassets.com/user-files/fec4089c24f6680e051578aa26c858839428103154a9139438773fba0112680f",
+      "emotion": "",
+      "genre": ""
     },
     {
       "slug": "别哭了_2026-11-29",
@@ -160,7 +376,14 @@
       },
       "poster": "/Users/wanglingwei/Music/番茄音乐/2026-11-29_别哭了/别哭了_poster.png",
       "lyrics_file": "[Intro]\n别哭了 夜已经深了\n你抱着手机坐到了天亮\n聊天记录翻到最后一句\n\n[Verse 1]\n他走的那天你没说一句挽留\n门关上的声音比想象中更轻\n你把他的衣服叠好放进纸箱\n却偷偷留下那件灰色的卫衣\n朋友问你还好吗你说没关系\n转身就在便利店门口哭红了眼\n冰箱里的牛奶过期了一个礼拜\n你连垃圾都懒得提下楼去\n\n[Chorus]\n别哭了 别哭了 你还在想他\n别哭了 别哭了 你就是放不下\n别哭了 别哭了 你爱得太傻\n算了吧 算了吧 他不会再回来啦\n你想他 想到天亮还不肯睡\n放不下 他一句在吗你就崩溃\n算了吧 你最后再哭这一回\n明天醒来 你就试着把他忘了\n\n[Verse 2]\n后来你们在路口碰到过一次\n你笑着说最近好像瘦了很多\n他说新店开张请你有空去坐\n你点头答应回家却难受了很久\n共同的朋友说他身边有了别人\n你盯着那张合照看了很久很久\n这次你没哭只是把所有灯打开\n可天亮以后枕头还是湿了一大片\n\n[Pre-Chorus]\n你知道他不爱你了你都知道\n可知道跟做到隔着好远好远\n再给自己最后一个晚上就好\n\n[Chorus]\n别哭了 别哭了 你还在想他\n别哭了 别哭了 你就是放不下\n别哭了 别哭了 你爱得太傻\n算了吧 算了吧 他不会再回来啦\n你想他 想到天亮还不肯睡\n放不下 他一句在吗你就崩溃\n算了吧 你最后再哭这一回\n明天醒来 你就试着把他忘了\n\n[Bridge]\n其实你不是非他不可\n只是那些好日子真的有过\n谢谢他来过 也谢谢你撑到了现在\n这一次换我把你接回家\n\n[Chorus]\n别哭了 别哭了 你还在想他\n别哭了 别哭了 你就是放不下\n别哭了 别哭了 你爱得太傻\n算了吧 算了吧 他不会再回来啦\n你想他 想到天亮还不肯睡\n放不下 他一句在吗你就崩溃\n算了吧 你最后再哭这一回\n明天醒来 你就试着把他忘了\n\n[Chorus]\n别哭了 别哭了 你还在想他\n别哭了 别哭了 你就是放不下\n别哭了 别哭了 你爱得太傻\n算了吧 算了吧 他不会再回来啦\n你想他 想到天亮还不肯睡\n放不下 他一句在吗你就崩溃\n算了吧 你最后再哭这一回\n明天醒来 你就试着把他忘了\n\n[Outro]\n别哭了 我在呢\n天亮了 我陪你吃早餐\n以后的路 我们慢慢走",
-      "duration": 289
+      "duration": 289,
+      "youmind_cover_cdn": "https://cdn.youmindassets.com/user-files/cdfefc7ec2a1839d183af35722bbe65956332d5de0cd1fa8ec56f27be9507d75",
+      "youmind_uploaded": true,
+      "youmind_cdn_date": "2026-11-29",
+      "youmind_poster_cdn": "https://cdn.youmindassets.com/user-files/f6eee80feb884f0ce5137465a772b6dd47b4e93ea268ea8c34a0b9b7a87ab3d6",
+      "youmind_mp3_cdn": "https://cdn.youmindassets.com/user-files/750458c9db0fd22ab9504521e973dcd4ce008364234a0ad00ab077a1dceb716d",
+      "emotion": "",
+      "genre": ""
     },
     {
       "slug": "转个圈_2026-11-28",
